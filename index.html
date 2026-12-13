@@ -24,7 +24,7 @@ body { padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area
 /* Tiny stand-in for the Claude dashboard runtime: loads the JSON datasets, runs the page's draw functions,
    keeps view settings (params) in memory, and reloads itself when a newer build is published. */
 (() => {
-  const BUILD = '20261212234148', IDS = ["book_board", "dvp", "dvp_run", "dvp_team", "our_slips", "page_css", "pl_books", "pl_cb", "pl_cons", "pl_hist", "pl_lines", "pl_log", "pl_proj", "pl_proj_model_only", "pl_role", "pl_run", "pl_track", "pl_why", "proj_ladders", "proj_logs", "proj_players", "sim_box", "sim_findings", "sim_games", "sim_ladders", "sim_lines", "sim_live", "sim_margin", "sim_median", "sim_moves", "sim_pickdist", "sim_picks", "sim_scorers", "slip_weeks", "thu_picks", "top_picks", "tp_breakdown", "tp_weeks", "wk7_picks"];
+  const BUILD = '20261212235248', IDS = ["book_board", "dvp", "dvp_run", "dvp_team", "our_slips", "page_css", "pl_books", "pl_cb", "pl_cons", "pl_hist", "pl_lines", "pl_log", "pl_proj", "pl_proj_model_only", "pl_role", "pl_run", "pl_track", "pl_why", "proj_ladders", "proj_logs", "proj_players", "sim_box", "sim_findings", "sim_games", "sim_ladders", "sim_lines", "sim_live", "sim_margin", "sim_median", "sim_moves", "sim_pickdist", "sim_picks", "sim_scorers", "slip_weeks", "thu_picks", "top_picks", "tp_breakdown", "tp_weeks", "wk7_picks"];
   const DATA = {}, ERR = {}, draws = new Map(), mounted = new WeakMap(), calcs = [], onData = [];
   let P = {};
   const render = () => {
@@ -84,7 +84,7 @@ body { padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area
 <section class="mm-page" id="picks" role="tabpanel" aria-labelledby="tab-picks">
 <div class="mm-card" id="top-card">
 <h2>Our Top Picks this week</h2>
-<p class="mm-note"><b id="tp-n"></b>Picks from the kinds of props with a proven record in our graded results. At most 3 per game. Locked at kickoff; live results update every minute. Tap a name for the player card.</p>
+<p class="mm-note"><b id="tp-n"></b>Picks from the kinds of props with a proven record in our graded results. Locked at kickoff; live results update every minute. Tap a name for the player card.</p>
 <p class="mm-note mm-xs" id="live-note"></p>
 <p class="mm-note mm-xs" data-draw="tp_pm" data-source="sim_games"></p>
 <div class="mm-scroll mm-tp-wrap">
